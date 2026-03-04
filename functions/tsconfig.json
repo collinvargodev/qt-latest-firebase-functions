@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "lib": 
+    ["esnext.asynciterable"],
+    "module": "CommonJS",
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "outDir": "lib",
+    "sourceMap": true,
+    "strict": true,
+    "target": "ES2021",
+    "resolveJsonModule": true
+  },
+  "compileOnSave": true,
+  "include": ["src" ], // Files to compile.
+  "exclude": ["node_modules"], // Files to skip compiling.
+}
